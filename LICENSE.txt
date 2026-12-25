@@ -1,0 +1,25 @@
+Pandora
+Copyright (c) 2026 Tim Vermeulen. All rights reserved.
+
+You may use this program and its accompanying neural network weights and
+endgame tablebase files (including separately distributed tablebases such as
+bb6.packed.bin) free of charge, for private and commercial purposes, and you
+may redistribute unmodified release files to others provided this notice is
+included.
+
+You may not sell the program or its data files, distribute modified binaries,
+or reverse engineer, decompile, or disassemble the program or its data files,
+except to the extent permitted by applicable law or by the licenses of the
+standard runtime libraries linked into the binary.
+
+Standard runtime libraries linked into prebuilt binaries:
+- Windows builds statically link LLVM libc++ / libc++abi / libunwind /
+  compiler-rt (Apache License 2.0 with LLVM Exception) and the MinGW-w64
+  runtime (see THIRD_PARTY_NOTICES.txt in the Windows archive).
+- Linux builds statically link libstdc++ / libgcc (GPL-3.0 with GCC Runtime
+  Library Exception).
+- macOS builds dynamically link Apple system libraries.
+
+This program is provided "as is", without warranty of any kind, express or
+implied. In no event shall the copyright holder be liable for any claim,
+damages, or other liability arising from the use of this program.
